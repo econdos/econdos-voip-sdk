@@ -1,0 +1,22 @@
+{
+  "name": "@econdos/econdos-voip",
+  "version": "1.0.0",
+  "description": "SDK do VoIP do eCondos: contrato das ações obrigatórias, cliente para o eCondos chamar o app e kit para o app implementar.",
+  "main": "src/index.js",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=14"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "econdos",
+    "voip",
+    "sdk"
+  ]
+}
