@@ -1,5 +1,5 @@
 {
-  "name": "@econdos/econdos-voip",
+  "name": "@econdos/econdos-voip-sdk",
   "version": "1.0.0",
   "description": "SDK do VoIP do eCondos: contrato das ações obrigatórias, cliente para o eCondos chamar o app e kit para o app implementar.",
   "main": "src/index.js",

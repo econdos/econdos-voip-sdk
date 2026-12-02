@@ -165,7 +165,7 @@ function createVoipClient({ baseUrl, secret, timeoutMs = DEFAULT_TIMEOUT_MS, fet
         requestId,
         sentAt: new Date().toISOString(),
         contractVersion: CONTRACT_VERSION,
-        sdk: '@econdos/econdos-voip'
+        sdk: '@econdos/econdos-voip-sdk'
       }
     })
 

@@ -1,4 +1,4 @@
-# @econdos/econdos-voip
+# @econdos/econdos-voip-sdk
 
 SDK do VoIP do eCondos. Define **o contrato** que todo app externo do tipo `voip` precisa implementar,
 **o cliente** que o eCondos usa para chamar esse app e **o kit** que o app usa para responder dentro do
@@ -33,7 +33,7 @@ POST https://voip.parceiro.com/api/getConfig
     "requestId": "4f1c1d0a-2f37-4e5b-9d3b-6a0f0f2a9c11",
     "sentAt": "2026-11-17T12:00:00.000Z",
     "contractVersion": "1.0.0",
-    "sdk": "@econdos/econdos-voip"
+    "sdk": "@econdos/econdos-voip-sdk"
   }
 }
 ```
@@ -79,7 +79,7 @@ então a implementação descobre na hora, não no eCondos.
 ## Usando o kit (lado de quem implementa)
 
 ```js
-const { createVoipServer } = require('@econdos/econdos-voip')
+const { createVoipServer } = require('@econdos/econdos-voip-sdk')
 
 const kit = createVoipServer({
   secret: process.env.VOIP_SECRET,
@@ -109,7 +109,7 @@ O kit faz o que não pode ficar a cargo do parceiro:
 ## Usando o cliente (lado do eCondos)
 
 ```js
-const { createVoipClient } = require('@econdos/econdos-voip')
+const { createVoipClient } = require('@econdos/econdos-voip-sdk')
 
 const client = createVoipClient({ baseUrl: app.voipBaseUrl, secret: app.voipSecret })
 
